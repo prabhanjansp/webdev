@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register Page</title>
+</head>
+
+<body>
+  <!--  forms collect  and submit user provided data and send it to a web server for processing -->
+  <h1>Register for the site
+    <!--  forms act as a container for various form elements  that allows user to input different types of  data -->
+    <!-- inputs
+       dropdown
+       text area
+       button -->
+    <!-- form submission
+        
+        forms need to know where and how to send the data-->
+    <form action="api/v1/lol" method="post">
+      <!-- action attributes specifies the location on the server where the form data should be sent upon submission where to send the data -->
+      <!-- method attribute specifies the HTTP method to be used when submitting the form data  how payload is sent to the server -->
+      <!-- there are three main html elements that allows user enter or select the data in a form
+            1)input type
+            2)select type 
+            3)textarea type -->
+
+      <!-- types of inputs
+ text password email number date checkbox radio button file submit reset button hidden button color range url tel search month week time datetime datetime-local
+             -->
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required placeholder="enter your username" maxlength="10"
+        disabled />
+      <br /><br />
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required placeholder="enter your email" />
+      <br /><br />
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required placeholder="enter your password" />
+      <br /><br />
+      <!-- mdn docs-->
+      <label for="information"> Enter your thoughts</label>
+      <textarea name="information" id="informatiom" placeholder="enter your thoughts" required rows="5"
+        cols="50 "> i would like to start this text area with the following </textarea>
+      <!-- what type :Movie Book -->
+      <!-- select and option tags -->
+      <label for="category"> category</label>
+      <select name="type" id="type">
+        <option value="movie">Movie</option>
+        <option value="book">Book</option>
+        <option value="series">Series</option>
+      </select>
+      <!-- movie is predefined value and Movie Displayed value -->
+      <button type="submit"> submit </button>
+      <button type="reset"> reset</button>
+    </form>
+</body>
+
+</html>
